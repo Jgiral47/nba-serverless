@@ -9,7 +9,7 @@ usando **MongoDB Atlas**, **Vercel Serverless Functions** y **Angular 21**.
 
 ```
 ┌─────────────────────────────────────────────────────────┐
-│                    CLIENTE (Browser)                     │
+│                    CLIENTE (Browser)                    │
 │              Angular 21 SPA — Vercel CDN                │
 └──────────────────────┬──────────────────────────────────┘
                        │ HTTP Requests
@@ -73,7 +73,7 @@ nba-serverless/
 ├── server.js                     # Express local (simula Vercel Functions)
 ├── vercel.json                   # Configuración de deploy Vercel
 ├── package.json
-├── .env                          # Variables de entorno (NO subir a Git)
+├── .env                          # Variables de entorno
 └── .gitignore
 ```
 
